@@ -1,6 +1,6 @@
 cask "docent" do
-  version "0.2.0"
-  sha256 "ecfd7d23899f9be1dd87cd9c7d4b3f76ee5b9f86cb482738d46ee0ba08517186"
+  version "0.3.0"
+  sha256 "ce50bddaf93735dc148c4521cf2fd502819593e3904cb846c3f1b55fcc480246"
 
   url "https://github.com/primandproper/docent/releases/download/v#{version}/Docent-v#{version}.zip"
   name "Docent"
